@@ -38,23 +38,30 @@ Note: Private Steam accounts may not provide enough information for personalized
 STEAMSTEALS RESULTS
 ------------------------
 Games owned: 21
-Total hours played: 4993.05
+Total hours played: 5079.28
 Favorite genre: Strategy
 
-TOP 5 PERSONALIZED RECOMMENDATIONS
-                  name                             genres  price  \
-63   Vampire Survivors         Action, Casual, Indie, RPG   4.99   
-8          Garry's Mod          Casual, Indie, Simulation   5.99   
-107     Slay the Spire                    Indie, Strategy   8.49   
-54   People Playground  Action, Casual, Indie, Simulation   9.99   
-13      Stardew Valley             Indie, RPG, Simulation  14.99   
+BEST HOURS PER DOLLAR
+name	price	hours_per_dollar
+220	Killing Floor 2	2.99	182.68
 
-     overall_score  
-63           96.76  
-8            94.56  
-107          93.76  
-54           93.71  
-13           93.56 
+
+BEST REVIEW-BASED VALUE
+name	price	value_score
+63	Vampire Survivors	4.99	96.24
+
+BEST COMMUNITY VALUE
+name	price	users_per_dollar
+21	Among Us	2.99	6688963.21
+
+TOP 5 PERSONALIZED RECOMMENDATIONS
+Game	Price	SteamSteals Value
+Slay the Spire	$8.49	96.26
+Cookie Clicker	$4.99	94.64
+Bloons TD 6	$13.99	92.66
+Don't Starve Together	$14.99	92.11
+Your Only Move Is HUSTLE	$4.99	88.51
+
 
 ## AI Use Disclosure
 I used ChatGPT to assist me with organizing and implementing my SteamSteals project. I primarily used ChatGPT to help create algebraic functions, troubleshoot errors, and better understand how different parts of my code work.
